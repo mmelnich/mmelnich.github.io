@@ -39,10 +39,16 @@ ninja.data = [{
           section: "News",},{id: "news-if-you-plan-on-attending-the-sc25-conference-come-join-my-bof-session-on-randnla-software",
           title: 'If you plan on attending the SC25 conference, come join my BoF session...',
           description: "",
-          section: "News",},{id: "news-if-you-plan-on-attending-the-sc26-conference-in-chicago-come-join-my-bof-session-on-numerical-linear-algebra-in-the-age-of-coding-agents-wednesday-november-18-at-5-15pm",
+          section: "News",},{id: "news-our-paper-with-dr-oleg-balabanov-and-dr-michael-mahoney-stable-matrix-free-q-less-qr-via-preconditioning-and-randomization-is-now-on-arxiv-its-main-algorithm-cqrrto-uses-randomized-preconditioning-to-make-a-single-cholesky-qr-pass-numerically-safe-for-any-numerically-full-rank-linear-operator-all-methods-are-implemented-in-randlapack",
+          title: 'Our paper with Dr. Oleg Balabanov and Dr. Michael Mahoney, Stable Matrix-Free Q-less...',
+          description: "",
+          section: "News",},{id: "news-if-you-plan-on-attending-the-sc26-conference-in-chicago-come-join-my-bof-session-on-numerical-linear-algebra-in-the-age-of-coding-agents-wednesday-november-18-at-5-15pm-the-session-s-page-is-on-the-website-of-the-numerical-proving-ground-tnpg-io-sc26",
           title: 'If you plan on attending the SC26 conference in Chicago, come join my...',
           description: "",
-          section: "News",},{id: "news-we-launched-the-numerical-proving-ground-our-research-program-on-assessing-the-reliability-of-numerical-software-against-its-specifications-beginning-with-numerical-linear-algebra-kernels-our-position-paper-is-now-on-arxiv-trustworthy-numerical-software-in-the-age-of-ai-what-would-turing-do",
+          section: "News",},{id: "news-our-position-paper-is-now-on-arxiv-trustworthy-numerical-software-in-the-age-of-ai-what-would-turing-do-it-reports-our-audit-of-a-public-gpu-qr-competition-describes-vscl-our-lean-library-of-mathematical-foundations-for-numerical-computing-and-proposes-verna-for-assessing-kernels-against-explicit-specifications",
+          title: 'Our position paper is now on arXiv: Trustworthy Numerical Software in the Age...',
+          description: "",
+          section: "News",},{id: "news-we-launched-the-numerical-proving-ground-our-research-program-on-assessing-the-reliability-of-numerical-software-against-its-specifications-beginning-with-numerical-linear-algebra-kernels",
           title: 'We launched The Numerical Proving Ground, our research program on assessing the reliability...',
           description: "",
           section: "News",},{id: "projects-computational-mathematics-for-and-with-ai-ml",
@@ -85,6 +91,13 @@ ninja.data = [{
         section: 'Socials',
         handler: () => {
           window.open("https://orcid.org/0009-0007-7749-188X", "_blank");
+        },
+      },{
+        id: 'social-scholar',
+        title: 'Google Scholar',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://scholar.google.com/citations?user=fUVFA5wAAAAJ", "_blank");
         },
       },{
       id: 'light-theme',
