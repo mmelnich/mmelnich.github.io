@@ -42,6 +42,9 @@ ninja.data = [{
           section: "News",},{id: "news-if-you-plan-on-attending-the-sc26-conference-in-chicago-come-join-my-bof-session-on-numerical-linear-algebra-in-the-age-of-coding-agents-wednesday-november-18-at-5-15pm",
           title: 'If you plan on attending the SC26 conference in Chicago, come join my...',
           description: "",
+          section: "News",},{id: "news-we-launched-the-numerical-proving-ground-our-research-program-on-assessing-the-reliability-of-numerical-software-against-its-specifications-beginning-with-numerical-linear-algebra-kernels-our-position-paper-is-now-on-arxiv-trustworthy-numerical-software-in-the-age-of-ai-what-would-turing-do",
+          title: 'We launched The Numerical Proving Ground, our research program on assessing the reliability...',
+          description: "",
           section: "News",},{id: "projects-computational-mathematics-for-and-with-ai-ml",
           title: 'Computational Mathematics for and with AI/ML',
           description: "Companion page for our group poster at the Math &amp; AI workshop in Seattle (August 18-20, 2026).",
@@ -57,6 +60,11 @@ ninja.data = [{
           description: "Companion page for our poster at the Sky Computing Lab End-of-Project meeting (UC Berkeley, October 21, 2026).",
           section: "Projects",handler: () => {
               window.location.href = "/projects/sky/";
+            },},{id: "projects-the-numerical-proving-ground",
+          title: 'The Numerical Proving Ground',
+          description: "Our research program on the reliability of numerical software: VSCL, a Lean library of numerical analysis, and VERNA, for assessing kernels against explicit specifications.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/tnpg/";
             },},{
         id: 'social-email',
         title: 'email',
