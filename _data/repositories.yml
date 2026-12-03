@@ -6,3 +6,5 @@ repo_description_lines_max: 2
 github_repos:
   - BallisticLA/RandLAPACK
   - BallisticLA/RandBLAS
+  - the-numerical-proving-ground/lean-computational-mathematics
+  - the-numerical-proving-ground/gpumode-kernel-audit-2026
