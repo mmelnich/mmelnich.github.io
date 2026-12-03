@@ -10,6 +10,7 @@ profile:
   image_circular: false # crops the image to make it circular
   more_info: >
     <p>Contact: <a href="mailto:mmelnich@berkeley.edu">mmelnich@berkeley.edu</a></p>
+    <p><a href="https://scholar.google.com/citations?user=fUVFA5wAAAAJ">Google Scholar</a></p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
